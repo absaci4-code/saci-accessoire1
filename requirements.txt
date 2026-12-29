@@ -1,0 +1,2 @@
+# No third-party Python packages are required for the local foundation build.
+# The backend uses Python standard-library modules and SQLite.

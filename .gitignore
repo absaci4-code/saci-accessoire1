@@ -1,0 +1,57 @@
+﻿# Private data and databases
+/data/
+/backups/
+*.sqlite
+*.sqlite3
+*.db
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+whatsapp.env
+
+# Local runtime files
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+.venv/
+venv/
+.vercel/
+
+# Local reports and update packages
+/reports/
+/SACI_ACCSESOIRE_CATEGORY_FIX/
+/SACI_ACCSESOIRE_COMPLETE_REBUILD/
+/SACI_ACCSESOIRE_DIRECT_ORDER_REBUILD/
+/SACI_ACCSESOIRE_READY_UPDATE/
+/SACI_ACCSESOIRE_REDESIGN_UPDATE/
+/SACI_ACCSESOIRE_TELEGRAM_UPDATE/
+/SACI_BRANDING_UPDATE/
+/SACI_PRODUCT_DETAILS_UPDATE/
+/_SACI_UPDATE/
+*.zip
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Asset backups
+/assets/*.backup*
+/assets/*_before_*
+
+# Historical update packages
+/SACI_ACCSESOIRE_CATEGORY_FIX/
+/SACI_ACCSESOIRE_COMPLETE_REBUILD/
+/SACI_ACCSESOIRE_DIRECT_ORDER_REBUILD/
+/SACI_ACCSESOIRE_READY_UPDATE/
+/SACI_ACCSESOIRE_REDESIGN_UPDATE/
+/SACI_ACCSESOIRE_TELEGRAM_UPDATE/
+/SACI_BRANDING_UPDATE/
+/SACI_PRODUCT_DETAILS_UPDATE/
+/_SACI_UPDATE/
+
+# Asset backups
+/assets/*.backup*
+/assets/*_before_*
